@@ -73,6 +73,8 @@ Neste laboratório uso principalmente **ataque de dicionário** (com listas pequ
 
 **Objetivo:** duas VMs no VirtualBox que enxergam **só uma à outra**, sem acesso à internet nem à sua rede de casa. Isso mantém o laboratório seguro.
 
+![Topologia do laboratório](images/topologia-lab.png)
+
 ### 3.1 Baixar
 
 - **Kali Linux** (imagem pronta para VirtualBox): https://www.kali.org/get-kali/#kali-virtual-machines
