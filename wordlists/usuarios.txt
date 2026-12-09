@@ -1,0 +1,14 @@
+msfadmin
+admin
+administrator
+user
+root
+service
+postgres
+sys
+klog
+ftp
+guest
+daemon
+mysql
+backup
