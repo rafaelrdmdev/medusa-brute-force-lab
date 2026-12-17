@@ -112,7 +112,7 @@ Teste a conexão a partir do Kali:
 ping 10.0.0.20
 ```
 
-> 📸 **Print sugerido:** `images/01-rede-ping.png` — o `ping` respondendo.
+![Ping do Kali para o Metasploitable respondendo](images/01-rede-ping.png)
 
 ---
 
@@ -141,7 +141,7 @@ PORT     STATE SERVICE     VERSION
 
 As portas que me interessam: **21 (FTP)**, **80 (HTTP/DVWA)** e **139/445 (SMB)**.
 
-> 📸 **Print sugerido:** `images/02-nmap.png`
+![Saída do nmap -sV mostrando as portas 21, 80 e 139/445 abertas](images/02-nmap.png)
 
 ---
 
@@ -183,7 +183,9 @@ ftp 10.0.0.20
 # 230 Login successful.
 ```
 
-> 📸 **Prints sugeridos:** `images/03-medusa-ftp.png` (o `[SUCCESS]`) e `images/04-ftp-login.png` (o login validado).
+![Medusa testando as credenciais no serviço FTP](images/03-medusa-ftp.png)
+
+![Login real no FTP funcionando — 230 Login successful](images/04-ftp-login.png)
 
 ---
 
@@ -215,7 +217,8 @@ A chave do ataque web é o **`DENY-SIGNAL`**: é o texto que o site mostra **qua
 
 **Resultado esperado:** `admin / password` como combinação válida.
 
-> 📸 **Print sugerido:** `images/05-medusa-dvwa.png`
+![Medusa encontrando a senha válida no formulário de login do DVWA](images/05-medusa-dvwa.png)
+
 > 💡 Em algumas versões o envio é `POST` em vez de `GET` — basta trocar `GET?` por `POST?` no `FORM-DATA`.
 
 ---
